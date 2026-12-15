@@ -121,7 +121,9 @@ fi
 
 echo "== nginx example"
 if command -v nginx >/dev/null 2>&1; then
-  sed "s#/var/log/nginx/#$TMP/#g" "$SKILL/examples/nginx-human-signal.conf" > "$TMP/example.conf"
+  # High port: nginx -t binds listen sockets on Linux, and CI runs without root.
+  sed -e "s#/var/log/nginx/#$TMP/#g" -e "s#listen 80;#listen 127.0.0.1:18080;#" \
+      "$SKILL/examples/nginx-human-signal.conf" > "$TMP/example.conf"
   cat > "$TMP/nginx.conf" <<EOF
 pid $TMP/nginx.pid;
 error_log $TMP/error.log;
