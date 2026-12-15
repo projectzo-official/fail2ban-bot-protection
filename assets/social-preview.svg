@@ -57,5 +57,5 @@
     <rect x="698" y="514" width="150" height="40" rx="20" fill="#1e293b" stroke="#334155"/>
     <text x="773" y="540" text-anchor="middle" fill="#e2e8f0">Tested in CI</text>
   </g>
-  <text x="1200" y="541" text-anchor="end" class="sans" font-size="18" fill="#64748b">MIT · github.com/projectzo-official</text>
+  <text x="1200" y="541" text-anchor="end" class="sans" font-size="18" fill="#64748b">Apache-2.0 · github.com/projectzo-official</text>
 </svg>
