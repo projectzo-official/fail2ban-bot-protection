@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title">
+  <title id="title">fail2ban-bot-protection: stop bots without banning real users</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#142744"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.15" cy="0.3" r="0.55">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <g transform="translate(80 92)">
+    <path d="M60 0 L120 23 V72 C120 114 92 144 60 159 C28 144 0 114 0 72 V23 Z" fill="#22c55e" fill-opacity="0.14" stroke="#22c55e" stroke-width="3.5"/>
+    <path d="M34 78 L53 97 L88 60" fill="none" stroke="#4ade80" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="232" y="160" class="mono" font-size="54" font-weight="700" fill="#f8fafc">fail2ban-bot-protection</text>
+  <text x="232" y="214" class="sans" font-size="30" fill="#cbd5e1">Stop bots. Never ban a real visitor.</text>
+
+  <g transform="translate(80 300)" class="sans">
+    <rect width="356" height="150" rx="16" fill="#0f172a" stroke="#334155"/>
+    <text x="28" y="52" font-size="22" font-weight="700" fill="#f8fafc">Rule standard</text>
+    <text x="28" y="88" font-size="17" fill="#94a3b8">Six rule classes. Only four</text>
+    <text x="28" y="114" font-size="17" fill="#94a3b8">may ban, always time-limited.</text>
+
+    <rect x="382" width="356" height="150" rx="16" fill="#0f172a" stroke="#334155"/>
+    <text x="410" y="52" font-size="22" font-weight="700" fill="#f8fafc">False-positive report</text>
+    <text x="410" y="88" font-size="17" fill="#94a3b8">Finds banned IPs that clicked</text>
+    <text x="410" y="114" font-size="17" fill="#94a3b8">an ad or signed in. Read-only.</text>
+
+    <rect x="764" width="356" height="150" rx="16" fill="#0f172a" stroke="#334155"/>
+    <text x="792" y="52" font-size="22" font-weight="700" fill="#f8fafc">Ready-made configs</text>
+    <text x="792" y="88" font-size="17" fill="#94a3b8">fail2ban jail.local, filter and</text>
+    <text x="792" y="114" font-size="17" fill="#94a3b8">nginx human-signal maps.</text>
+  </g>
+
+  <g class="sans" font-size="18" font-weight="600">
+    <rect x="80" y="514" width="112" height="40" rx="20" fill="#1e293b" stroke="#334155"/>
+    <text x="136" y="540" text-anchor="middle" fill="#e2e8f0">fail2ban</text>
+    <rect x="204" y="514" width="94" height="40" rx="20" fill="#1e293b" stroke="#334155"/>
+    <text x="251" y="540" text-anchor="middle" fill="#e2e8f0">nginx</text>
+    <rect x="310" y="514" width="150" height="40" rx="20" fill="#1e293b" stroke="#334155"/>
+    <text x="385" y="540" text-anchor="middle" fill="#e2e8f0">WAF · ipset</text>
+    <rect x="472" y="514" width="214" height="40" rx="20" fill="#22c55e" fill-opacity="0.14" stroke="#22c55e"/>
+    <text x="579" y="540" text-anchor="middle" fill="#86efac">Agent Skill · SKILL.md</text>
+    <rect x="698" y="514" width="150" height="40" rx="20" fill="#1e293b" stroke="#334155"/>
+    <text x="773" y="540" text-anchor="middle" fill="#e2e8f0">Tested in CI</text>
+  </g>
+  <text x="1200" y="541" text-anchor="end" class="sans" font-size="18" fill="#64748b">MIT · github.com/projectzo-official</text>
+</svg>

@@ -1,0 +1,44 @@
+# fail2ban jail.local: time-limited, incremental bans (see SKILL.md, "Required safeguards" 1).
+# A one-off false positive expires on its own; repeat offenders escalate up to bantime.maxtime.
+# Requires fail2ban 0.11 or later (bantime.increment).
+
+[DEFAULT]
+bantime            = 1h
+bantime.increment  = true
+bantime.factor     = 2
+bantime.maxtime    = 1w
+# Keep ban history long enough for "repeat offender" to mean something.
+dbpurgeage         = 30d
+findtime           = 10m
+# Add your monitoring addresses here, but still test new rules from outside them (see SKILL.md).
+ignoreip           = 127.0.0.1/8 ::1
+
+# Class F: server login. Website visitors are never affected, so longer bans are acceptable.
+[sshd]
+enabled   = true
+bantime   = 1w
+maxretry  = 5
+
+# Class A: paths no human requests (/.env, /.git/config, exploit probes). One hit is enough.
+# nginx writes to this log only when the rule fired and the request had no human signal.
+[web-impossible-paths]
+enabled   = true
+port      = http,https
+filter    = web-jail-line
+backend   = auto
+logpath   = /var/log/nginx/jail-impossible-paths.log
+maxretry  = 1
+bantime   = 1d
+
+# Class B: declared tools (curl, python-requests, empty user agent) on page URLs.
+[web-declared-tools]
+enabled   = true
+port      = http,https
+filter    = web-jail-line
+backend   = auto
+logpath   = /var/log/nginx/jail-declared-tools.log
+maxretry  = 3
+bantime   = 1h
+
+# Class D (fingerprint guesses: protocol version, missing Sec-Fetch-*) and class E (rate limits)
+# deliberately have NO jail. Refuse the single request in the web server; do not ban.

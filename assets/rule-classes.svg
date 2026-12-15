@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
+  <title id="title">Six rule classes, two verdicts</title>
+  <desc id="desc">A impossible-for-humans paths, B declared tools, C named crawlers and F server login may ban, with time limits. D fingerprint guesses and E volume rules must never ban: refuse the request or answer 429.</desc>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .card { fill: #0f172a; stroke: #334155; }
+    .h { font-size: 22px; font-weight: 700; fill: #f8fafc; }
+    .ex { font-size: 15px; fill: #cbd5e1; }
+    .badge { font-size: 14px; font-weight: 700; }
+  </style>
+  <rect width="1280" height="620" rx="20" fill="#0b1220"/>
+
+  <text x="40" y="58" class="sans" font-size="28" font-weight="700" fill="#f8fafc">Six rule classes, two verdicts</text>
+  <text x="40" y="88" class="sans" font-size="16" fill="#94a3b8">Classify every rule before it is allowed to ban. Fingerprint and volume rules shape traffic; they never feed a jail.</text>
+
+  <!-- Row 1 -->
+  <g transform="translate(40 120)">
+    <rect class="card" width="384" height="220" rx="14"/>
+    <circle cx="40" cy="44" r="20" fill="#ef4444" fill-opacity="0.18" stroke="#ef4444"/>
+    <text x="40" y="51" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#fca5a5">A</text>
+    <text x="74" y="52" class="sans h">Impossible for humans</text>
+    <text x="24" y="100" class="mono ex">/.env   /.git/config</text>
+    <text x="24" y="126" class="mono ex">/wp-login.php on non-WordPress</text>
+    <text x="24" y="152" class="sans ex">Known exploit and probe paths</text>
+    <rect x="24" y="170" width="236" height="32" rx="8" fill="#ef4444" fill-opacity="0.16" stroke="#ef4444"/>
+    <text x="142" y="191" text-anchor="middle" class="sans badge" fill="#fca5a5">BAN · 1 day, escalating</text>
+  </g>
+  <g transform="translate(448 120)">
+    <rect class="card" width="384" height="220" rx="14"/>
+    <circle cx="40" cy="44" r="20" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b"/>
+    <text x="40" y="51" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#fcd34d">B</text>
+    <text x="74" y="52" class="sans h">Declared tools</text>
+    <text x="24" y="100" class="mono ex">curl   python-requests</text>
+    <text x="24" y="126" class="mono ex">Go-http-client</text>
+    <text x="24" y="152" class="sans ex">Empty user agent on page URLs</text>
+    <rect x="24" y="170" width="236" height="32" rx="8" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b"/>
+    <text x="142" y="191" text-anchor="middle" class="sans badge" fill="#fcd34d">BAN · 1 hour, escalating</text>
+  </g>
+  <g transform="translate(856 120)">
+    <rect class="card" width="384" height="220" rx="14"/>
+    <circle cx="40" cy="44" r="20" fill="#a78bfa" fill-opacity="0.18" stroke="#a78bfa"/>
+    <text x="40" y="51" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#c4b5fd">C</text>
+    <text x="74" y="52" class="sans h">Named crawlers</text>
+    <text x="24" y="100" class="sans ex">Crawlers you choose to exclude</text>
+    <text x="24" y="126" class="sans ex">Verified by user agent,</text>
+    <text x="24" y="152" class="sans ex">reverse DNS or ASN</text>
+    <rect x="24" y="170" width="236" height="32" rx="8" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa"/>
+    <text x="142" y="191" text-anchor="middle" class="sans badge" fill="#c4b5fd">BAN · long is acceptable</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(40 364)">
+    <rect class="card" width="384" height="220" rx="14" stroke="#22c55e" stroke-opacity="0.6"/>
+    <circle cx="40" cy="44" r="20" fill="#22c55e" fill-opacity="0.18" stroke="#22c55e"/>
+    <text x="40" y="51" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#86efac">D</text>
+    <text x="74" y="52" class="sans h">Fingerprint guesses</text>
+    <text x="24" y="100" class="sans ex">HTTP/1.0 or HTTP/1.1 over HTTPS</text>
+    <text x="24" y="126" class="mono ex">missing Sec-Fetch-*</text>
+    <text x="24" y="152" class="sans ex">Header order, old browser versions</text>
+    <rect x="24" y="170" width="236" height="32" rx="8" fill="#22c55e" fill-opacity="0.16" stroke="#22c55e"/>
+    <text x="142" y="191" text-anchor="middle" class="sans badge" fill="#86efac">NEVER BAN · refuse at most</text>
+  </g>
+  <g transform="translate(448 364)">
+    <rect class="card" width="384" height="220" rx="14" stroke="#22c55e" stroke-opacity="0.6"/>
+    <circle cx="40" cy="44" r="20" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8"/>
+    <text x="40" y="51" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#7dd3fc">E</text>
+    <text x="74" y="52" class="sans h">Volume</text>
+    <text x="24" y="100" class="sans ex">Rate limits</text>
+    <text x="24" y="126" class="sans ex">Request bursts</text>
+    <text x="24" y="152" class="sans ex">Busy shared networks (CGNAT)</text>
+    <rect x="24" y="170" width="236" height="32" rx="8" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
+    <text x="142" y="191" text-anchor="middle" class="sans badge" fill="#7dd3fc">NEVER BAN · answer 429</text>
+  </g>
+  <g transform="translate(856 364)">
+    <rect class="card" width="384" height="220" rx="14"/>
+    <circle cx="40" cy="44" r="20" fill="#a78bfa" fill-opacity="0.18" stroke="#a78bfa"/>
+    <text x="40" y="51" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#c4b5fd">F</text>
+    <text x="74" y="52" class="sans h">Server login</text>
+    <text x="24" y="100" class="sans ex">SSH password guessing</text>
+    <text x="24" y="126" class="sans ex">Control-panel brute force</text>
+    <text x="24" y="152" class="sans ex">No website visitor affected</text>
+    <rect x="24" y="170" width="236" height="32" rx="8" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa"/>
+    <text x="142" y="191" text-anchor="middle" class="sans badge" fill="#c4b5fd">BAN · long is acceptable</text>
+  </g>
+</svg>
