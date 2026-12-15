@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/fail2ban-0.11%2B-2ea44f" alt="fail2ban 0.11+">
   <img src="https://img.shields.io/badge/nginx-supported-009639" alt="nginx">
   <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-8250df" alt="Agent Skill">
+  <a href="https://github.com/agile6v/awesome-nginx#tools"><img src="https://awesome.re/mentioned-badge.svg" alt="Mentioned in Awesome nginx"></a>
 </p>
 
 # fail2ban bot protection without banning real users
