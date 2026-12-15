@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/projectzo-official/fail2ban-bot-protection/actions/workflows/tests.yml"><img src="https://github.com/projectzo-official/fail2ban-bot-protection/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="Apache-2.0 license"></a>
   <img src="https://img.shields.io/badge/fail2ban-0.11%2B-2ea44f" alt="fail2ban 0.11+">
   <img src="https://img.shields.io/badge/nginx-supported-009639" alt="nginx">
   <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-8250df" alt="Agent Skill">
@@ -227,4 +227,6 @@ Issues and pull requests are welcome. Please run `tests/run-tests.sh` before ope
 
 ## License
 
-[MIT](LICENSE) © Projectzo
+[Apache License 2.0](LICENSE). Copyright 2026 Projectzo.
+
+You may use, modify and redistribute this project, including commercially. Redistributions must keep the [NOTICE](NOTICE) file and mark changed files. The license grants no right to use the Projectzo name or logo.
