@@ -17,7 +17,7 @@ jobs:
       matrix:
         awk: [mawk, gawk, original-awk]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Install test tools
@@ -33,7 +33,7 @@ jobs:
     name: macOS (BSD awk, bash 3.2)
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Install test tools
