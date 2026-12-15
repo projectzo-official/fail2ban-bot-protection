@@ -1,7 +1,7 @@
 ---
 name: fail2ban-bot-protection
 description: Bot protection for fail2ban, nginx, Apache, WAF and ipset setups that blocks bots without banning real users. Use when adding, reviewing or debugging a fail2ban jail, ban rule, filter or blocklist; when choosing bantime, recidive, incremental bans or ignoreip whitelists; when users report "site can't be reached", timeouts or visits that last a few seconds; when ad traffic shows unusually short sessions; when deciding whether to unban an IP; or before re-enabling a paused banning system.
-license: MIT
+license: Apache-2.0
 ---
 
 # fail2ban bot protection without false bans
