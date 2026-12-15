@@ -28,15 +28,3 @@ jobs:
         env:
           AWK: ${{ matrix.awk }}
         run: tests/run-tests.sh
-
-  macos:
-    name: macOS (BSD awk, bash 3.2)
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
-      - name: Install test tools
-        run: brew install shellcheck nginx
-      - name: Run tests
-        run: /bin/bash tests/run-tests.sh

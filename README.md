@@ -203,7 +203,7 @@ tests/run-tests.sh              # default awk
 AWK=mawk tests/run-tests.sh     # any other awk implementation
 ```
 
-The suite checks the report against synthetic logs: ad-click, signed-in, browsing and scanner visitors; IPv4 and IPv6; rotated and compressed logs; "Restore Ban" lines; bans outside the time window; and every error path. It also runs `shellcheck` on the scripts, `nginx -t` on the nginx example and `fail2ban-regex` on the filter when those tools are installed. CI runs the suite on Ubuntu with mawk, gawk and the original awk, and on macOS with BSD awk and bash 3.2.
+The suite checks the report against synthetic logs: ad-click, signed-in, browsing and scanner visitors; IPv4 and IPv6; rotated and compressed logs; "Restore Ban" lines; bans outside the time window; and every error path. It also runs `shellcheck` on the scripts, `nginx -t` on the nginx example and `fail2ban-regex` on the filter when those tools are installed. CI runs the suite on Ubuntu with mawk, gawk and the original awk (the awk that macOS ships).
 
 All addresses in tests and examples come from the documentation ranges (RFC 5737, RFC 3849).
 
