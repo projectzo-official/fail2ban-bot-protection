@@ -18,9 +18,13 @@
 # Example:
 #   sudo ./ban-fp-report.sh --since "$(date -d '-1 day' '+%F %R')" \
 #        --human-paths '^/(account|dashboard|checkout)' /var/log/nginx/access.log*
+
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Projectzo
+
 set -euo pipefail
 
-VERSION=1.0.0
+VERSION=1.0.1
 AWK="${AWK:-awk}"   # override to test other implementations: AWK=mawk, AWK=gawk
 SINCE="$(date -d '-1 day' '+%Y-%m-%d %H:%M' 2>/dev/null || date -v-1d '+%Y-%m-%d %H:%M')"
 F2B_LOG=/var/log/fail2ban.log

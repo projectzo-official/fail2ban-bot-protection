@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Projectzo
+#
 # Test suite for fail2ban-bot-protection.
 #   - ban-fp-report.sh: behaviour on synthetic fail2ban and nginx logs (documentation IP ranges only)
 #   - shellcheck on every shell script            (skipped if shellcheck is not installed)
