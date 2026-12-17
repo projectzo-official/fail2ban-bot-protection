@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/projectzo-official/fail2ban-bot-protection/actions/workflows/tests.yml"><img src="https://github.com/projectzo-official/fail2ban-bot-protection/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
+  <a href="https://github.com/projectzo-official/fail2ban-bot-protection/releases/latest"><img src="https://img.shields.io/github/v/release/projectzo-official/fail2ban-bot-protection?sort=semver" alt="latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="Apache-2.0 license"></a>
   <img src="https://img.shields.io/badge/fail2ban-0.11%2B-2ea44f" alt="fail2ban 0.11+">
   <img src="https://img.shields.io/badge/nginx-supported-009639" alt="nginx">
@@ -141,7 +142,7 @@ cp -r fail2ban-bot-protection/fail2ban-bot-protection ~/.claude/skills/
 cp -r fail2ban-bot-protection/fail2ban-bot-protection <your-project>/.claude/skills/
 ```
 
-- **Claude apps:** zip the inner `fail2ban-bot-protection/` folder and upload it as a custom skill.
+- **Claude apps:** download [`fail2ban-bot-protection.zip`](https://github.com/projectzo-official/fail2ban-bot-protection/releases/latest/download/fail2ban-bot-protection.zip) from the latest release and upload it as a custom skill.
 - **Other agents:** copy the folder into the skills directory your agent reads (see its documentation).
 - **Without an AI agent:** `SKILL.md` is plain Markdown and works as a review checklist; the script and configuration examples run on their own.
 
@@ -225,6 +226,8 @@ assets/                               # README graphics
 ## Contributing
 
 Issues and pull requests are welcome. Please run `tests/run-tests.sh` before opening a pull request and add a test for any change to the report script.
+
+If this project saved you time or a wrongly banned visitor, a ⭐ helps other administrators find it.
 
 ## License
 
